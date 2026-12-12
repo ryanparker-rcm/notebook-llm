@@ -32,18 +32,18 @@
 
   <main class="doc">
     <h1>Privacy</h1>
-    <p>Last updated: October 2026</p>
+    <p>Last updated: December 2026</p>
 
     <h2>What stays on your device</h2>
     <ul>
       <li>The books, PDFs, links and pasted text you add.</li>
       <li>Your chat history for the current session, your settings, your streak and badges.</li>
-      <li>Your API key, which is stored only on your computer.</li>
     </ul>
 
     <h2>What is sent over the internet</h2>
     <ul>
-      <li><b>Your questions.</b> To answer, the app sends your question and the passages of your sources that are relevant to it to an AI service (Google's Gemini API), using your API key. Your whole library is not uploaded.</li>
+      <li><b>Your questions.</b> To answer, the app sends your question, the recent messages in the chat and passages of your sources to our server (hosted by Cloudflare), which passes them on to an AI service (Google's Gemini API). If you only have a small amount of source text, all of it may be sent. Our server does not save your questions, sources or answers.</li>
+      <li><b>Your daily count.</b> Our server checks that you are signed in and keeps a count of how many questions your account asked that day, so everyone gets a fair share.</li>
       <li><b>Your account.</b> When you create an account, your email and password are handled by an authentication service (Firebase Authentication, provided by Google). We never see your password.</li>
     </ul>
 
