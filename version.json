@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
-  "build": 3,
-  "notes": "NCERT textbooks now download properly on phones, and big chapters no longer go missing."
+  "version": "1.1.2",
+  "build": 4,
+  "notes": "A new animated loading screen when you open the app."
 }
